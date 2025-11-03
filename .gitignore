@@ -1,0 +1,9 @@
+# 敏感憑證檔案
+credentials.json
+token.json
+
+# 輸出的 Excel 檔案
+*.xlsx
+
+# Python 快取
+__pycache__/
