@@ -12,7 +12,7 @@ from googleapiclient.errors import HttpError
 #    - 在瀏覽器中打開您的 Google Drive 資料夾。
 #    - 查看網址列，ID 是 'folders/' 後面的那串文字。
 #    - 例如：https://drive.google.com/drive/folders/1a2b3c4d5e6f7g8h9i0j -> ID 就是 '1a2b3c4d5e6f7g8h9i0j'
-FOLDER_ID = '1VPpEJ7MQ4VxRm1ombIg7KBnftg96PODq'
+FOLDER_ID = 'your_file_id'
 
 # 2. Google API 憑證檔案的名稱。請確保您從 Google Cloud 下載的檔案名稱與此相符。
 CREDENTIALS_FILE = 'credentials.json'
